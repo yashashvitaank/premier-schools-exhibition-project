@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premier Schools Exhibition</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="white-navbar">
+    <div class="white-navbar__brand">
+      <img src="assets/logo.png" alt="Premier Schools Exhibition logo" />
+    </div>
+    <button type="button" class="register-btn register-btn--dark">
+      <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" aria-hidden="true" focusable="false">
+        <path d="M7 17L17 7M17 7H9M17 7V15" />
+      </svg>
+      REGISTER NOW
+    </button>
+  </header>
+
+  <!-- Purple sticky bar: hidden until scroll, then fixed. Not a <header> so it
+       doesn't create a second competing banner landmark; main.js keeps its
+       aria-hidden state in sync with the scroll-triggered .visible class. -->
+  <div class="purple-navbar" id="purpleNav" inert aria-hidden="true">
+    <div class="purple-navbar__brand">
+      <img src="assets/logo.png" alt="Premier Schools Exhibition logo" />
+    </div>
+    <button type="button" class="register-btn register-btn--light">
+      Register Now
+      <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" aria-hidden="true" focusable="false">
+        <path d="M7 17L17 7M17 7H9M17 7V15" />
+      </svg>
+    </button>
+  </div>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title">
+            Discover Gurugram’s <br />
+            <span class="hero__title--highlight">Top 30+ Schools</span>
+          </h1>
+          <p class="hero__subtitle">ALL IN ONE PLACE</p>
+
+          <div class="schedule">
+            <div class="schedule__inner">
+              <div class="schedule__item">
+                <div class="schedule__venue">
+                  <span class="schedule__title">Apparel House,</span>
+                  <span class="schedule__subtitle">Sec 44, Gurugram</span>
+                </div>
+                <div class="schedule__details">
+                  <span class="schedule__date">2-3 August 2025</span>
+                  <span class="schedule__time">Sat-Sun | 10AM - 6PM</span>
+                </div>
+              </div>
+
+              <div class="schedule__item">
+                <div class="schedule__venue">
+                  <span class="schedule__title">Apparel House,</span>
+                  <span class="schedule__subtitle">Sec 44, Gurugram</span>
+                </div>
+                <div class="schedule__details">
+                  <span class="schedule__date">2-3 August 2025</span>
+                  <span class="schedule__time">Sat-Sun | 10AM - 6PM</span>
+                </div>
+              </div>
+
+              <div class="schedule__item">
+                <div class="schedule__venue">
+                  <span class="schedule__title">Apparel House,</span>
+                  <span class="schedule__subtitle">Sec 44, Gurugram</span>
+                </div>
+                <div class="schedule__details">
+                  <span class="schedule__date">2-3 August 2025</span>
+                  <span class="schedule__time">Sat-Sun | 10AM - 6PM</span>
+                </div>
+              </div>
+
+              <div class="schedule__item">
+                <div class="schedule__venue">
+                  <span class="schedule__title">Apparel House,</span>
+                  <span class="schedule__subtitle">Sec 44, Gurugram</span>
+                </div>
+                <div class="schedule__details">
+                  <span class="schedule__date">2-3 August 2025</span>
+                  <span class="schedule__time">Sat-Sun | 10AM - 6PM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__gallery" id="heroGallery" role="region" aria-roledescription="carousel"
+          aria-label="Photo gallery">
+
+          <div class="hero__gallery-col hero__gallery-col--offset">
+            <div class="hero__gallery-track">
+              <img src="assets/hero-1.png" alt="Child 1" class="hero__gallery-img" />
+              <img src="assets/hero-2.png" alt="Child 2" class="hero__gallery-img" />
+              <img src="assets/hero-3.png" alt="Child 3" class="hero__gallery-img" />
+              <img src="assets/hero-4.png" alt="Child 4" class="hero__gallery-img" />
+              <img src="assets/hero-1.png" alt="Child 1" class="hero__gallery-img hero__gallery-img--dup" />
+              <img src="assets/hero-2.png" alt="Child 2" class="hero__gallery-img hero__gallery-img--dup" />
+              <img src="assets/hero-3.png" alt="Child 3" class="hero__gallery-img hero__gallery-img--dup" />
+              <img src="assets/hero-4.png" alt="Child 4" class="hero__gallery-img hero__gallery-img--dup" />
+            </div>
+          </div>
+
+          <div class="hero__gallery-col">
+            <div class="hero__gallery-track">
+              <img src="assets/hero-5.png" alt="Child 5" class="hero__gallery-img" />
+              <img src="assets/hero-6.png" alt="Child 6" class="hero__gallery-img" />
+              <img src="assets/hero-7.png" alt="Child 7" class="hero__gallery-img" />
+              <img src="assets/hero-8.png" alt="Child 8" class="hero__gallery-img" />
+              <img src="assets/hero-5.png" alt="Child 5" class="hero__gallery-img hero__gallery-img--dup" />
+              <img src="assets/hero-6.png" alt="Child 6" class="hero__gallery-img hero__gallery-img--dup" />
+              <img src="assets/hero-7.png" alt="Child 7" class="hero__gallery-img hero__gallery-img--dup" />
+              <img src="assets/hero-8.png" alt="Child 8" class="hero__gallery-img hero__gallery-img--dup" />
+            </div>
+          </div>
+
+          <div class="hero__gallery-col hero__gallery-col--offset">
+            <div class="hero__gallery-track">
+              <img src="assets/hero-9.png" alt="Child 9" class="hero__gallery-img" />
+              <img src="assets/hero-10.png" alt="Child 10" class="hero__gallery-img" />
+              <img src="assets/hero-11.png" alt="Child 11" class="hero__gallery-img" />
+              <img src="assets/hero-12.png" alt="Child 12" class="hero__gallery-img" />
+              <img src="assets/hero-9.png" alt="Child 9" class="hero__gallery-img hero__gallery-img--dup" />
+              <img src="assets/hero-10.png" alt="Child 10" class="hero__gallery-img hero__gallery-img--dup" />
+              <img src="assets/hero-11.png" alt="Child 11" class="hero__gallery-img hero__gallery-img--dup" />
+              <img src="assets/hero-12.png" alt="Child 12" class="hero__gallery-img hero__gallery-img--dup" />
+            </div>
+          </div>
+
+        </div>
+
+        <div class="hero__form-card">
+          <h3 class="hero__form-title">Enquire Now</h3>
+          <form class="hero__form">
+            <div class="hero__form-group">
+              <input type="text" class="hero__form-input" placeholder="Parent's Name" />
+            </div>
+            <div class="hero__form-group">
+              <input type="tel" class="hero__form-input" placeholder="Phone number" />
+            </div>
+            <div class="hero__form-group">
+              <input type="text" class="hero__form-input" placeholder="Which grade are you looking for?" />
+            </div>
+            <button type="submit" class="btn-submit">
+              <span class="btn-submit__icon">
+                <img src="assets/btn-arrow.png" alt="">
+              </span>
+
+              <span class="btn-submit__text">
+                <span>SUBMIT</span>
+              </span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-section">
+      <div class="stats-section__grid">
+        <div class="stats-section__card">
+          <img src="assets/leaf.png" class="stats-section__leaf stats-section__leaf--left" alt="" />
+          <img src="assets/leaf.png" class="stats-section__leaf stats-section__leaf--right" alt="" />
+
+          <div class="stats-section__content">
+            <p>Trusted by</p>
+            <h3>1 Million+</h3>
+            <p>Parents</p>
+          </div>
+        </div>
+
+        <div class="stats-section__card">
+          <img src="assets/leaf.png" class="stats-section__leaf stats-section__leaf--left" alt="" />
+          <img src="assets/leaf.png" class="stats-section__leaf stats-section__leaf--right" alt="" />
+
+          <div class="stats-section__content">
+            <h3>22+</h3>
+            <p>Years</p>
+            <p>of Legacy</p>
+          </div>
+        </div>
+
+        <div class="stats-section__card">
+          <img src="assets/leaf.png" class="stats-section__leaf stats-section__leaf--left" alt="" />
+          <img src="assets/leaf.png" class="stats-section__leaf stats-section__leaf--right" alt="" />
+
+          <div class="stats-section__content">
+            <h3>500+</h3>
+            <p>Participating</p>
+            <p>Schools</p>
+          </div>
+        </div>
+
+        <div class="stats-section__card">
+          <img src="assets/leaf.png" class="stats-section__leaf stats-section__leaf--left" alt="" />
+          <img src="assets/leaf.png" class="stats-section__leaf stats-section__leaf--right" alt="" />
+
+          <div class="stats-section__content">
+            <h3>17 Cities</h3>
+            <p>Across the</p>
+            <p>Globe</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="schools-marquee" aria-label="Participating schools">
+      <h2 class="schools-marquee__heading">Participating Schools</h2>
+
+      <!-- Row 1 : scrolls left on desktop -->
+      <div class="schools-marquee__row" tabindex="0">
+        <ul class="schools-marquee__track schools-marquee__track--left">
+          <!-- Set A -->
+          <li class="schools-marquee__item">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-1.jpg" alt="School logo" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-2.jpg" alt="School logo" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-3.jpg" alt="School logo" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-4.png" alt="School logo" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-5.png" alt="School logo" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-6.png" alt="School logo" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-1.jpg" alt="School logo" />
+            </figure>
+          </li>
+
+          <!-- Set A duplicated (identical, same order — required for the seamless loop) -->
+          <li class="schools-marquee__item" aria-hidden="true">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-1.jpg" alt="" role="presentation" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item" aria-hidden="true">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-2.jpg" alt="" role="presentation" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item" aria-hidden="true">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-3.jpg" alt="" role="presentation" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item" aria-hidden="true">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-4.png" alt="" role="presentation" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item" aria-hidden="true">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-5.png" alt="" role="presentation" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item" aria-hidden="true">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-6.png" alt="" role="presentation" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item" aria-hidden="true">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-1.jpg" alt="" role="presentation" />
+            </figure>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Row 2 : scrolls right on desktop -->
+      <div class="schools-marquee__row" tabindex="0">
+        <ul class="schools-marquee__track schools-marquee__track--right">
+          <!-- Set B -->
+          <li class="schools-marquee__item">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-1.jpg" alt="School logo" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-2.jpg" alt="School logo" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-3.jpg" alt="School logo" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-4.png" alt="School logo" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-5.png" alt="School logo" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-6.png" alt="School logo" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-1.jpg" alt="School logo" />
+            </figure>
+          </li>
+
+          <!-- Set B duplicated (identical, same order — required for the seamless loop) -->
+          <li class="schools-marquee__item" aria-hidden="true">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-1.jpg" alt="" role="presentation" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item" aria-hidden="true">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-2.jpg" alt="" role="presentation" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item" aria-hidden="true">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-3.jpg" alt="" role="presentation" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item" aria-hidden="true">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-4.png" alt="" role="presentation" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item" aria-hidden="true">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-5.png" alt="" role="presentation" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item" aria-hidden="true">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-6.png" alt="" role="presentation" />
+            </figure>
+          </li>
+          <li class="schools-marquee__item" aria-hidden="true">
+            <figure class="schools-marquee__logo">
+              <img class="schools-marquee__img" src="assets/school-logo-1.jpg" alt="" role="presentation" />
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Block: event-video ===== -->
+    <section class="event-video" aria-label="Event video">
+      <div class="event-video__frame">
+        <video class="event-video__video" poster="poster.jpg" preload="metadata" playsinline>
+          <source src="assets/event-video.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+
+        <button type="button" class="event-video__toggle" aria-label="Play event video" aria-pressed="false">
+          <span class="event-video__toggle-icon" aria-hidden="true">
+            <!-- Play icon -->
+            <svg class="event-video__icon event-video__icon--play" viewBox="0 0 24 24" width="20" height="20">
+              <path d="M8 5v14l11-7z" fill="currentColor"></path>
+            </svg>
+            <!-- Pause icon -->
+            <svg class="event-video__icon event-video__icon--pause" viewBox="0 0 24 24" width="20" height="20">
+              <path d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor"></path>
+            </svg>
+          </span>
+          <span class="event-video__toggle-label">Play Event Video</span>
+        </button>
+      </div>
+    </section>
+
+    <script src="main.js"></script>
+
+    <!-- ===== Block: schools-choice ===== -->
+    <section class="schools-choice" aria-label="Choose the school that fits you best">
+      <h2 class="schools-choice__heading">
+        Choose the School That Fits You Best
+      </h2>
+
+      <div class="schools-choice__viewport" tabindex="0">
+        <ul class="schools-choice__track">
+          <li class="schools-choice__item" role="group" aria-roledescription="slide" aria-label="Slide 1 of 4">
+            <article class="schools-choice__card">
+              <img class="schools-choice__image" src="assets/unnamed%20(2).png"
+                alt="Pre-Schools &amp; Early Learning Centres" />
+              <div class="schools-choice__overlay">
+                <h3 class="schools-choice__title">
+                  Pre-Schools &amp; Early Learning Centres
+                </h3>
+                <p class="schools-choice__text">
+                  Nurturing foundational skills for toddlers and pre-primary
+                  children.
+                </p>
+              </div>
+            </article>
+          </li>
+
+          <li class="schools-choice__item" role="group" aria-roledescription="slide" aria-label="Slide 2 of 4">
+            <article class="schools-choice__card">
+              <img class="schools-choice__image" src="assets/second-pic.png" alt="K&ndash;12 CBSE Day Schools" />
+              <div class="schools-choice__overlay">
+                <h3 class="schools-choice__title">
+                  K&ndash;12 CBSE Day Schools
+                </h3>
+                <p class="schools-choice__text">
+                  Reputed schools offering complete schooling from Kindergarten
+                  to Grade 12.
+                </p>
+              </div>
+            </article>
+          </li>
+
+          <li class="schools-choice__item" role="group" aria-roledescription="slide" aria-label="Slide 3 of 4">
+            <article class="schools-choice__card">
+              <img class="schools-choice__image" src="assets/third-pic.png" alt="Heritage to New-Age Schools" />
+              <div class="schools-choice__overlay">
+                <h3 class="schools-choice__title">
+                  Heritage to New-Age Schools
+                </h3>
+                <p class="schools-choice__text">
+                  Time-tested schools to innovative pedagogy, tech enabled,
+                  future-ready schools
+                </p>
+              </div>
+            </article>
+          </li>
+
+          <li class="schools-choice__item" role="group" aria-roledescription="slide" aria-label="Slide 4 of 4">
+            <article class="schools-choice__card">
+              <img class="schools-choice__image" src="assets/fourth-pic.png" alt="International Curriculum Schools" />
+              <div class="schools-choice__overlay">
+                <h3 class="schools-choice__title">
+                  International Curriculum Schools
+                </h3>
+                <p class="schools-choice__text">
+                  Offering IB, Cambridge, Finnish and other global curricula
+                  with a global learning environment.
+                </p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Pagination dots: shown on mobile only -->
+      <div class="schools-choice__dots" role="tablist" aria-label="Slide navigation">
+        <button type="button" class="schools-choice__dot schools-choice__dot--active" role="tab"
+          aria-label="Go to slide 1" aria-current="true"></button>
+        <button type="button" class="schools-choice__dot" role="tab" aria-label="Go to slide 2"
+          aria-current="false"></button>
+        <button type="button" class="schools-choice__dot" role="tab" aria-label="Go to slide 3"
+          aria-current="false"></button>
+        <button type="button" class="schools-choice__dot" role="tab" aria-label="Go to slide 4"
+          aria-current="false"></button>
+      </div>
+    </section>
+    <!-- ===== Block: preschedule-hero ===== -->
+    <section class="preschedule-hero" aria-label="Pre-schedule your school appointments">
+      <img class="preschedule-hero__bg" src="assets/participation-img.png" alt="" />
+
+      <div class="preschedule-hero__overlay"></div>
+
+      <div class="preschedule-hero__content">
+        <p class="preschedule-hero__eyebrow">
+          Exciting Opportunities for Parents!
+        </p>
+        <h2 class="preschedule-hero__heading">
+          Pre-schedule Your<br />School Appointments
+        </h2>
+        <p class="preschedule-hero__subheading">To Avoid Rush</p>
+
+        <button type="button" class="preschedule-hero__cta">
+          <span class="preschedule-hero__cta-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16">
+              <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round" fill="none"></path>
+            </svg>
+          </span>
+          <span class="preschedule-hero__cta-label">PRE-SCHEDULE NOW</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ===== Block: attractions ===== -->
+    <section class="attractions" aria-labelledby="attractions-heading">
+      <div class="attractions__container">
+        <!-- Left Image Cluster -->
+        <div class="attractions__image-cluster">
+          <div class="attractions__diamond attractions__diamond--top">
+            <img src="assets/attraction-1.png" alt="" />
+          </div>
+
+          <div class="attractions__diamond attractions__diamond--left">
+            <img src="assets/attraction-2.png" alt="" />
+          </div>
+
+          <div class="attractions__diamond attractions__diamond--right">
+            <img src="assets/attraction-3.png" alt="" />
+          </div>
+
+          <div class="attractions__diamond attractions__diamond--bottom">
+            <img src="assets/attraction-4.png" alt="" />
+          </div>
+        </div>
+
+        <!-- Star Logo -->
+        <div class="attractions__star">
+          <img src="assets/attraction-star.png" alt="" />
+        </div>
+
+        <!-- Right Content -->
+        <div class="attractions__content">
+          <h2 id="attractions-heading">
+            Other Attractions for<br />
+            Parents & Kids
+          </h2>
+
+          <div class="attractions__tabs">
+            <button type="button" class="attractions__tab attractions__tab--active" aria-pressed="true">PREMIER KIDZ
+              AWARDS</button>
+            <button type="button" class="attractions__tab" aria-pressed="false">THE PARENT EXCHANGE</button>
+          </div>
+
+          <h3>Premier Kidz Awards</h3>
+
+          <p>
+            A prestigious platform celebrating young talent and building
+            confidence by giving children the spotlight to shine.
+          </p>
+
+          <a href="#" class="attractions__cta">
+            <span class="attractions__cta-icon" aria-hidden="true">↗</span>
+            <span class="attractions__cta-label">TO KNOW MORE</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Block exhibition must visit -->
+
+    <section class="must-visit" aria-labelledby="must-visit-heading">
+      <div class="must-visit__container">
+        <h2 id="must-visit-heading" class="must-visit__heading">What Makes This Exhibition a Must-Visit</h2>
+
+        <div class="must-visit__viewport" role="region" aria-roledescription="carousel"
+          aria-label="Exhibition highlights">
+          <div class="must-visit__track">
+            <div class="must-visit__card" role="group" aria-roledescription="slide" aria-label="Slide 1 of 5">
+              <img src="assets/Vector-1.png" alt="" />
+              <h3>Interact Directly with School Heads</h3>
+              <p>Get answers straight from the experts</p>
+            </div>
+            <div class="must-visit__card" role="group" aria-roledescription="slide" aria-label="Slide 2 of 5">
+              <img src="assets/vector-2.png" alt="" />
+              <h3>Compare Curriculum & Pedagogy</h3>
+              <p>
+                Understand the differences between CBSE, ICSE, IB, Cambridge,
+                Finnish & more
+              </p>
+            </div>
+            <div class="must-visit__card" role="group" aria-roledescription="slide" aria-label="Slide 3 of 5">
+              <img src="assets/vector-3.png" alt="" />
+              <h3>Get Exclusive Fee Structures & Offers</h3>
+              <p>Access transparent information and avail offers</p>
+            </div>
+            <div class="must-visit__card" role="group" aria-roledescription="slide" aria-label="Slide 4 of 5">
+              <img src="assets/vector-4.png" alt="" />
+              <h3>Explore Schools Offerings</h3>
+              <p>
+                Preview infrastructure, co-curricular, teaching methodology and
+                culture
+              </p>
+            </div>
+            <div class="must-visit__card" role="group" aria-roledescription="slide" aria-label="Slide 5 of 5">
+              <img src="assets/vector-5.png" alt="" />
+              <h3>On-the-Spot Admissions & Counselling</h3>
+              <p>Save time with instant applications and expert guidance</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="must-visit__nav">
+          <button type="button" class="must-visit__nav-btn must-visit__nav-btn--prev" aria-label="Previous highlight">
+            <img src="assets/arrow-left.png" alt="" />
+          </button>
+          <button type="button" class="must-visit__nav-btn must-visit__nav-btn--next" aria-label="Next highlight">
+            <img src="assets/arrow-right.png" alt="" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="video-reviews" aria-labelledby="video-reviews-heading">
+      <h2 class="video-reviews__title" id="video-reviews-heading">What Makes Parents Choose Us</h2>
+
+      <div class="video-reviews__wrapper" role="region" aria-roledescription="carousel"
+        aria-label="Visitor video reviews">
+        <div class="video-reviews__track">
+          <!-- One .video-review-card per video. Add/remove cards freely — -->
+          <!-- the carousel JS recalculates slide count from how many exist. -->
+          <article class="video-review-card" role="group" aria-roledescription="slide" aria-label="Slide 1 of 4">
+            <div class="video-review-card__media">
+              <video class="video-review-card__thumb" src="assets/Visitor's Review1.mp4" preload="metadata"
+                playsinline muted aria-label="Visitor sharing their experience at the exhibition"></video>
+              <button type="button" class="video-review-card__play" aria-label="Play visitor review video">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+              <span class="video-review-card__label">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+                Visitor's Review
+              </span>
+            </div>
+          </article>
+
+          <article class="video-review-card" role="group" aria-roledescription="slide" aria-label="Slide 2 of 4">
+            <div class="video-review-card__media">
+              <video class="video-review-card__thumb" src="assets/Visitor's Review2.mp4" preload="metadata"
+                playsinline muted aria-label="Visitor sharing their experience at the exhibition"></video>
+              <button type="button" class="video-review-card__play" aria-label="Play visitor review video">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+              <span class="video-review-card__label">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+                Visitor's Review
+              </span>
+            </div>
+          </article>
+
+          <article class="video-review-card" role="group" aria-roledescription="slide" aria-label="Slide 3 of 4">
+            <div class="video-review-card__media">
+              <video class="video-review-card__thumb" src="assets/Visitor's Review3.mp4" preload="metadata"
+                playsinline muted aria-label="Visitor sharing their experience at the exhibition"></video>
+              <button type="button" class="video-review-card__play" aria-label="Play visitor review video">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+              <span class="video-review-card__label">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+                Visitor's Review
+              </span>
+            </div>
+          </article>
+
+          <article class="video-review-card" role="group" aria-roledescription="slide" aria-label="Slide 4 of 4">
+            <div class="video-review-card__media">
+              <video class="video-review-card__thumb" src="assets/Visitor's Review4.mp4" preload="metadata"
+                playsinline muted aria-label="Visitor sharing their experience at the exhibition"></video>
+              <button type="button" class="video-review-card__play" aria-label="Play visitor review video">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+              <span class="video-review-card__label">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+                Visitor's Review
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="video-reviews__nav">
+        <button type="button" class="video-reviews__arrow video-reviews__arrow--prev"
+          aria-label="Show previous videos">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M15 5l-7 7 7 7" />
+          </svg>
+        </button>
+        <button type="button" class="video-reviews__arrow video-reviews__arrow--next" aria-label="Show next videos">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <section class="gallery" aria-labelledby="gallery-heading">
+      <h2 class="gallery__title" id="gallery-heading">Gallery</h2>
+      <div class="gallery__viewport" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Gallery">
+        <div class="gallery__track">
+          <figure class="gallery__item" role="group" aria-roledescription="slide" aria-label="Slide 1 of 6">
+            <img class="gallery__image" src="assets/galleery-1.jpg" alt="Gallery photo 1" loading="lazy" />
+          </figure>
+
+          <figure class="gallery__item" role="group" aria-roledescription="slide" aria-label="Slide 2 of 6">
+            <img class="gallery__image" src="assets/gallery-2.jpg" alt="Gallery photo 2" loading="lazy" />
+          </figure>
+
+          <figure class="gallery__item" role="group" aria-roledescription="slide" aria-label="Slide 3 of 6">
+            <img class="gallery__image" src="assets/gallery-3.jpg" alt="Gallery photo 3" loading="lazy" />
+          </figure>
+
+          <figure class="gallery__item" role="group" aria-roledescription="slide" aria-label="Slide 4 of 6">
+            <img class="gallery__image" src="assets/gallery-4.jpg" alt="Gallery photo 4" loading="lazy" />
+          </figure>
+
+          <figure class="gallery__item" role="group" aria-roledescription="slide" aria-label="Slide 5 of 6">
+            <img class="gallery__image" src="assets/gallery-5.jpg" alt="Gallery photo 5" loading="lazy" />
+          </figure>
+
+          <figure class="gallery__item" role="group" aria-roledescription="slide" aria-label="Slide 6 of 6">
+            <img class="gallery__image" src="assets/gallery-6.jpg" alt="Gallery photo 6" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="assets/logo.png" alt="Logo" />
+        </div>
+
+        <address class="footer__box">
+          <img src="assets/location-img.png" alt="" />
+          <div>
+            <h4>Corporate Office:</h4>
+            <p>
+              Suite B-5, Ballygunge Park Tower,<br />
+              67B Ballygunge Circular Road,<br />
+              Kolkata - 700019
+            </p>
+          </div>
+        </address>
+
+        <address class="footer__box">
+          <img src="assets/location-img.png" alt="" />
+          <div>
+            <h4>Ahmedabad Office:</h4>
+            <p>
+              12/AA, Swastik Chambers, Near CU<br />
+              Shah College, Ashram Road,<br />
+              Ahmedabad - 380009
+            </p>
+          </div>
+        </address>
+
+        <div class="footer__box">
+          <img src="assets/call-icon.png" alt="" />
+          <div>
+            <h4>Call us on</h4>
+            <a href="tel:9674805912">9674805912</a>
+            <a href="tel:9674585012">9674585012</a>
+          </div>
+        </div>
+
+        <div class="footer__follow">
+          <h4>Follow us on</h4>
+
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram"><img src="assets/insta-icon.png" alt="" /></a>
+            <a href="#" aria-label="Facebook"><img src="assets/facebook-icon.png" alt="" /></a>
+            <a href="#" aria-label="YouTube"><img src="assets/youtube-icon.png" alt="" /></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__copyright">
+      Copyright 2025 | All rights reserved. Premier Schools Exhibition
+    </div>
+  </footer>
+</body>
+
+</html>
